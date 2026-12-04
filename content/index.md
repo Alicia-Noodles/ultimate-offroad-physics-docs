@@ -11,3 +11,7 @@ Start with [your first drive](examples/first-drive.md). Then [pick up a trailer]
 ## Build in your own project
 
 [Generate a truck from your mesh](authoring/vehicle.md), [convert an existing Landscape and paint a muddy road](examples/landscape.md), and [connect an Epic Water river](examples/river.md). The example project's trucks, maps, garage and driving HUD are project assets. The plugin supplies the simulation components and editor tools.
+
+## Plugin API reference
+
+[Browse classes, structs, enums and delegates](api/index.md). Look up a setting by its C++ name to find its type, purpose and declared default, or open a component to see its Blueprint functions, parameters and events.
