@@ -1,0 +1,14 @@
+[project]
+site_url = "https://alicia-noodles.github.io/ultimate-offroad-physics-docs/"
+docs_dir = "content"
+site_dir = "docs"
+site_name = "Ultimate Off-Road Physics"
+site_description = "Drive SwitchbackReach and build multi-axle vehicles, deformable trails and river crossings in Unreal Engine."
+site_author = "ParallelBeamStudio"
+copyright = "Copyright 2026 ParallelBeamStudio"
+nav = [{ Home = "index.md" }, { Examples = [{ "Drive SwitchbackReach" = "examples/first-drive.md" }, { "Tow a loaded trailer" = "examples/trailer.md" }, { "Recover a truck" = "examples/winch.md" }, { "Paint a muddy road" = "examples/landscape.md" }, { "Build a river crossing" = "examples/river.md" }, { "Drive with a friend" = "examples/coop.md" }] }, { Authoring = [{ "Build a vehicle" = "authoring/vehicle.md" }, { "Customize a truck" = "authoring/garage.md" }, { "Trees, grass and rocks" = "authoring/foliage.md" }] }, { Reference = [{ "Driving controls" = "reference/controls.md" }, { "Physics and feedback" = "reference/systems.md" }, { "Troubleshooting" = "reference/troubleshooting.md" }] }]
+[project.theme]
+features = ["navigation.tabs", "navigation.sections", "navigation.top", "content.code.copy"]
+[project.theme.palette]
+primary = "teal"
+accent = "amber"
