@@ -388,6 +388,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Play the showcase">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#configure-the-project-in-unreal-editor" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Configure the project in Unreal Editor
+      </span>
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
 </li>
       
         <li class="md-nav__item">
@@ -5157,6 +5174,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Play the showcase">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#configure-the-project-in-unreal-editor" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Configure the project in Unreal Editor
+      </span>
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
 </li>
       
         <li class="md-nav__item">
@@ -5199,12 +5233,21 @@
 
 
 <h1 id="ultimate-off-road-physics">Ultimate Off-Road Physics<a class="headerlink" href="#ultimate-off-road-physics" title="Permanent link">&para;</a></h1>
-<p>Drive a Trail4 through a muddy crossing, use a bumper shackle to pull a second truck free, or hitch a loaded semi to the Heavy6. <strong>SwitchbackReach</strong> is the playable showcase for the Unreal Engine 5.8.2 example project.</p>
+<p>Drive a Trail4 through a muddy crossing, use a bumper shackle to pull a second truck free, or hitch a loaded semi to the Heavy6. <strong>SwitchbackReach</strong> is the playable showcase for the Unreal Engine 5.8.2 plugin on Windows x64.</p>
 <p><img alt="Trail4 outside the SwitchbackReach garage with its manual shift gate open" src="assets/switchback.png" /></p>
 <h2 id="play-the-showcase">Play the showcase<a class="headerlink" href="#play-the-showcase" title="Permanent link">&para;</a></h2>
+<h3 id="configure-the-project-in-unreal-editor">Configure the project in Unreal Editor<a class="headerlink" href="#configure-the-project-in-unreal-editor" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Enable <strong>Ultimate Off-Road Physics</strong> in <strong>Edit → Plugins</strong> and restart when prompted.</li>
+<li>With Play stopped, open <strong>Tools → Ultimate Off-Road Tools → Showcase Setup</strong>. You can also click <strong>Check Showcase Setup</strong> on the Ultimate Off-Road Tools dashboard.</li>
+<li>In a project dedicated to the showcase, click <strong>Set Up Showcase Automatically</strong>. It configures Enhanced Input, Common UI and Windows input glyphs, physics substepping, SwitchbackReach packaging and startup maps, and the showcase co-op Game Instance. Use <strong>Apply Selected</strong> in an existing game to keep your own startup maps, Game Instance or viewport client. <strong>DX12 and Shader Model 6</strong> is opt-in and may trigger shader compilation.</li>
+<li>Review the proposed changes, confirm, and restart Unreal Editor. The tool saves copies of the original config files under <code>Saved/OffroadShowcaseSetup/</code>. To undo changes, close Unreal Editor and restore the backed-up files to the project's <code>Config/</code> folder.</li>
+<li>Enable <strong>Show Plugin Content</strong> in the Content Browser, open <strong>Ultimate Off-Road Physics Content → Maps → SwitchbackReach</strong>, and press <strong>Play</strong>.</li>
+</ol>
+<p>Use these steps when opening the showcase in Unreal Editor. The standalone Windows demo already has its project settings and can be launched directly after extraction.</p>
 <p>Start with <a href="examples/first-drive/">your first drive</a>. Then <a href="examples/trailer/">pick up a trailer</a>, <a href="examples/winch/">choose a winch point</a>, or <a href="examples/coop/">host a cooperative session</a>. The <a href="reference/controls/">controls reference</a> covers the shared driving HUD on both trucks.</p>
 <h2 id="build-in-your-own-project">Build in your own project<a class="headerlink" href="#build-in-your-own-project" title="Permanent link">&para;</a></h2>
-<p><a href="authoring/vehicle/">Generate a truck from your mesh</a>, <a href="examples/landscape/">convert an existing Landscape and paint a muddy road</a>, and <a href="examples/river/">connect an Epic Water river</a>. The example project's trucks, maps, garage and driving HUD are project assets. The plugin supplies the simulation components and editor tools.</p>
+<p><a href="authoring/vehicle/">Generate a truck from your mesh</a>, <a href="examples/landscape/">convert an existing Landscape and paint a muddy road</a>, and <a href="examples/river/">connect an Epic Water river</a>. The plugin includes the trucks, showcase map, garage, shared driving HUD, simulation components and editor tools.</p>
 <h2 id="plugin-api-reference">Plugin API reference<a class="headerlink" href="#plugin-api-reference" title="Permanent link">&para;</a></h2>
 <p><a href="api/">Browse classes, structs, enums and delegates</a>. Look up a setting by its C++ name to find its type, purpose and declared default, or open a component to see its Blueprint functions, parameters and events.</p>
 
