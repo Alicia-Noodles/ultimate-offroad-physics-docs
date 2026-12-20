@@ -13,14 +13,7 @@ Browse the types declared by Ultimate Offroad Physics and its integrated Epic Wa
 
 ### Classes
 
-- [UKiteConceptCommandlet](UKiteConceptCommandlet.md)
 - [USwitchbackReachCommandlet](USwitchbackReachCommandlet.md)
-
-## OffroadWildernessArt
-
-### Classes
-
-- [UOffroadLookCommandlet](UOffroadLookCommandlet.md)
 
 ## UltimateOffroadPhysics
 

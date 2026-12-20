@@ -43,7 +43,7 @@ Content Browser folder for generated assets.
 
 **Type** · FString
 
-**Header initializer** · `TEXT("/Game/OffroadDemo/Authoring")`
+**Header initializer** · `TEXT("/UltimateOffroadPhysics/Authoring")`
 
 2. Destination · EditAnywhere
 

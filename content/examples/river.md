@@ -8,3 +8,8 @@ The showcase's **Main river** and **Timber creek** use Epic Water Body actors. E
 4. Change the spline velocity and restart Play to sample the edited channel. The rendered banks and the sampled sections can differ at tight bends; check both sides of the bank with telemetry.
 
 On the default-map SwitchbackReach river check, peak pickup buoyancy was **10.29 kN** and downstream drag was **25.22 kN**. The utility trailer measured **15.90 kN** and **0.64 kN** respectively. These are observations from that crossing, not tuning targets.
+
+## Wake and foam
+Enable the Unreal Shallow Water waves group in Showcase Setup and restart the editor. Enable Vehicle Waves on the provider and tune its impact radius, strength and speed threshold. Assign a Feedback Profile to the vehicle or trailer configuration. Under Water → Water Effects, adjust wake length, width, strength, bow height, spray, foam radius and lifetime. A material instance of M_VehicleWaterWake exposes Foam Coverage, Foam Tint, Foam Shadow Fill and Rolling Crest Height Cm.
+
+Native water impulses currently follow the local player's vehicle and its attached trailer. The wake surface and Niagara effects are visual feedback; the existing water provider supplies the hydrodynamic forces.

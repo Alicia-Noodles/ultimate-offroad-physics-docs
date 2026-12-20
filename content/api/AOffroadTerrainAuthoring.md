@@ -31,7 +31,7 @@ Content Browser destination for the generated terrain asset.
 
 **Type** · FString
 
-**Header initializer** · `TEXT("/Game/OffroadTerrain/DA_GroundPatch")`
+**Header initializer** · `TEXT("/UltimateOffroadPhysics/Terrain/DA_GroundPatch")`
 
 Conversion · EditAnywhere
 

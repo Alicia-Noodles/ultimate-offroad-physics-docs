@@ -11,6 +11,10 @@ Data Asset defining a trailer's body, running gear, coupling hardware and parked
 
 ## Properties
 
+### FeedbackProfile
+
+Optional [UOffroadFeedbackProfile](UOffroadFeedbackProfile.md) used for trailer spray, bow wakes and foam.
+
 ### ChassisRig
 
 Skeletal mesh supplying the chassis physics asset and trailer mount sockets.

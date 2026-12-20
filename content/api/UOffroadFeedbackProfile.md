@@ -139,6 +139,14 @@ Available camera response presets.
 
 Camera · EditAnywhere · BlueprintReadWrite
 
+### WaterWakeMaterial
+
+Material for surface crests and foam, editable in Blueprint or on a feedback Data Asset.
+
+### WaterEffects
+
+[Water effects settings](FOffroadWaterEffects.md) for the amount and shape of the wake, spray and foam.
+
 ## Functions
 
 ### ValidateFeedback

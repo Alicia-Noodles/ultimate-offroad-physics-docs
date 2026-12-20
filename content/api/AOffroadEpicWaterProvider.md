@@ -40,3 +40,14 @@ Follow an Epic river's channel width, elevation, current and depth along its spl
 **Header initializer** · `false`
 
 Epic Water · EditAnywhere · BlueprintReadWrite
+
+### bVehicleWaves
+
+Enable local truck and attached trailer impacts in Unreal Shallow Water. Default: false.
+
+| Property | Description | Default |
+| --- | --- | --- |
+| WaveMinimumSpeedMps | Minimum water-relative speed for an impact | 0.15 |
+| WaveImpactStrength | Scales the impact intensity | 1.4 |
+| BodyImpactRadiusCm | Radius of chassis wake impact | 120 cm |
+| WheelImpactRadiusCm | Radius of wet wheel disturbance | 80 cm |

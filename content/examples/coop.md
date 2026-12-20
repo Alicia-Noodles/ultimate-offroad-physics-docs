@@ -4,16 +4,16 @@ Use the same build on both computers. The example supports a listen host. The ow
 
 ## Launch the packaged example
 
-On the hosting computer:
+Use your packaged project executable in place of YourProject.exe. On the host, run
 
 ```text
-UltimateOffroad.exe -OffroadMap=SwitchbackReach -OffroadHost -Port=7849
+YourProject.exe -OffroadMap=SwitchbackReach -OffroadHost -Port=7849
 ```
 
 On the joining computer, replace HOST_ADDRESS with the host's reachable address. For two processes on one computer, use 127.0.0.1.
 
 ```text
-UltimateOffroad.exe -OffroadJoin=HOST_ADDRESS:7849
+YourProject.exe -OffroadJoin=HOST_ADDRESS:7849
 ```
 
 ## Try a two-truck recovery
