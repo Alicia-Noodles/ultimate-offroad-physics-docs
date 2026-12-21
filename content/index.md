@@ -25,3 +25,7 @@ Start with [your first drive](examples/first-drive.md). Then [pick up a trailer]
 ## Plugin API reference
 
 [Browse classes, structs, enums and delegates](api/index.md). Look up a setting by its C++ name to find its type, purpose and declared default, or open a component to see its Blueprint functions, parameters and events.
+
+## Release status
+
+[Read the current release notes and measured verification scope](release-notes.md).
